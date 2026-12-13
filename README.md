@@ -5,6 +5,14 @@
 
 Sara is a conversational sales assistant for an online clothing store. A shopper who could not find what they wanted in the virtual fitting room chats with Sara, who asks about the item type, sleeve length, sleeve type, collar and colour, then shows matching garments as images and checks whether the suggestions helped.
 
+## Demo
+
+A full conversation with the trained model: the shopper asks for a red blouse with short sleeves and a collar.
+
+![Sara chat demo: greeting, item type, sleeve length, sleeve type, collar, colour, product suggestions and feedback](docs/sara-demo-chat.png)
+
+<sub>Real replies from the trained Sara model (Rasa 2.8.34), test run Dec 2026, shown in a chat-style layout. Product images are placeholders.</sub>
+
 ## My role
 
 This chatbot was one component of a final-year group project, **"Virtual Dressing Room"**, at the Sri Lanka Institute of Information Technology (SLIIT), published at IEEE ICAC 2021:
