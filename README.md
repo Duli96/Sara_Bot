@@ -11,7 +11,7 @@ A full conversation with the trained model: the shopper asks for a red blouse wi
 
 ![Sara chat demo: greeting, item type, sleeve length, sleeve type, collar, colour, product suggestions and feedback](docs/sara-demo-chat.png)
 
-<sub>Real replies from the trained Sara model (Rasa 2.8.34), test run Dec 2026, shown in a chat-style layout. Product images are illustrations.</sub>
+<sub>Real replies from the trained Sara model (Rasa 2.8.34), test run Dec 2026, shown in a chat-style layout. Product photos by Robert Chan and Margo Evardson on [Unsplash](https://unsplash.com).</sub>
 
 ## My role
 
