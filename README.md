@@ -50,8 +50,6 @@ rasa run actions                   # terminal 1: custom action server on :5055
 rasa shell                         # terminal 2: chat in the terminal
 ```
 
-Try: `hi` → `I need help` → `no` → pick **Dress** → follow the buttons → `blue`.
-
 ### Telegram (optional)
 
 1. Create a bot with [@BotFather](https://t.me/BotFather) and copy its token.
