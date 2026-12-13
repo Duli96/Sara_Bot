@@ -64,11 +64,10 @@ rasa shell                         # terminal 2: chat in the terminal
 2. `cp credentials.example.yml credentials.yml` and fill in the token, bot username and a public HTTPS URL (for example from ngrok).
 3. `rasa run --credentials credentials.yml`
 
-## Planned features (yet to be developed)
+## Planned at the time (not implemented)
 
-The paper describes the full chatbot design. This code covers the guided product search; the parts below were planned but are not implemented yet:
+The paper describes the full chatbot design. This code covers the guided product search. The features below were planned at the time but were not implemented in this version:
 
-- **Suit recommendations**: suggesting a matching item (for example a skirt for a blouse, or trousers for a T-shirt). Response templates exist in `domain.yml`, but no stories use them yet.
+- **Suit recommendations**: suggesting a matching item (for example a skirt for a blouse, or trousers for a T-shirt).
 - **Add-to-cart follow-up**: encouraging the shopper to look at a matching item after they add something to the cart.
 - **Collaborative filtering**: recommending items using user-based and item-based nearest-neighbour filtering on body measurements, skin tone and past purchases.
-- **Backend integration**: connecting the bot to the app's database and API, so product suggestions come from the catalogue instead of fixed image links.
