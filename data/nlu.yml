@@ -1,0 +1,241 @@
+version: "2.0"
+
+nlu:
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hello there
+    - good morning
+    - good evening
+    - moin
+    - hey there
+    - let's go
+    - hey dude
+    - goodmorning
+    - goodevening
+    - good afternoon
+
+- intent: goodbye
+  examples: |
+    - good afternoon
+    - cu
+    - good by
+    - cee you later
+    - good night
+    - bye
+    - goodbye
+    - have a nice day
+    - see you around
+    - bye bye
+    - see you later
+
+- intent: affirm
+  examples: |
+    - yes
+    - y
+    - Yes 🙂
+    - indeed
+    - of course
+    - that sounds good
+    - correct
+    - okay
+    - Yes, great!
+
+- intent: deny
+  examples: |
+    - no
+    - n
+    - never
+    - I don't think so
+    - don't like that
+    - no way
+    - not really
+    - No, not much
+    - No 🙁
+
+- intent: mood_great
+  examples: |
+    - perfect
+    - great
+    - amazing
+    - feeling like a king
+    - wonderful
+    - I am feeling very good
+    - I am great
+    - I am amazing
+    - I am going to save the world
+    - super stoked
+    - extremely good
+    - so so perfect
+    - so good
+    - so perfect
+
+- intent: welcome_message
+  examples: |
+    - welcome
+    - welcome message
+    - I don't feel very well
+    - I am disappointed
+    - super sad
+    - I'm so sad
+    - sad
+    - very sad
+    - unhappy
+    - not good
+    - not very good
+    - extremly sad
+    - so saad
+    - so sad
+
+- intent: bot_challenge
+  examples: |
+    - are you a bot?
+    - are you a human?
+    - am I talking to a bot?
+    - am I talking to a human?
+
+- intent: need_help
+  examples: |
+    - I need help
+    - yes I need help
+    - I want help
+    - Yes please help me
+
+- intent: not_needed_help
+  examples: |
+    - I do not need help
+    - I do  not want help
+    - No I don`t want help
+    - No I don`t need help
+
+- intent: satisfied
+  examples: |
+    - Yes
+    - Yes they are good
+    - perfect
+    - sounds good
+    - sounds greate
+
+- intent: not_satisfied
+  examples: |
+    - no
+    - No, I couldn`t find the item which I was looking for
+    - It`s not match for me
+    - I don`t like them
+    - They weren`t good
+    - boring
+
+- intent: colors
+  examples: |
+    - Red
+    - Pink
+    - Orange
+    - Yellow
+    - Purple
+    - Green
+    - Blue
+    - Brown
+    - Violet
+    - Olive
+    - Navy
+
+- intent: female_cloth
+  examples: |
+    - Dress
+    - Blouse
+    - Shirt
+    - T-shirt
+    - Coat
+    - Skirt
+    - Pant
+    - Jean
+    - Short
+    - Legging
+
+- intent: female_dress
+  examples: |
+    - Dress
+    - Frock
+    - dress
+
+- intent: female_blouse
+  examples: |
+    - blouse
+    - Blouse
+  
+- intent: sleeves_length_dress
+  examples: |
+    - Short Sleeve(halfway between shoulder & elbow)
+    - between shoulder & elbow
+
+- intent: sleeves_type_dress
+  examples: |
+    - Short
+    - short
+
+- intent: collar_type_dress
+  examples: |
+    - collar less
+    - no collars
+
+- intent: collar_type_blouse
+  examples: |
+    - with collars
+
+- intent: pattern_dress
+  examples: |
+    - polka 
+    - dot
+
+- intent: color_dress
+  examples: |
+    - blue
+    - navy blue
+    - dark blue
+    - sky blue
+
+- intent: color_blouse
+  examples: |
+    - red
+    - orange
+    - dark red
+
+# - intent: male_cloth
+#   examples: |
+#     - Shirt
+#     - T-shirt
+#     - Pant
+#     - Short
+
+# - intent: sleeves_length
+#   examples: |
+#     - Sleeveless(tank)
+#     - Short Sleeve(halfway between shoulder & elbow)
+#     - Medium Sleeve(appx to the elbow)
+#     - 3/4 Sleeve(halfway between elbow & wrist)
+#     - Long Sleeve(to wrist)
+
+# - intent: dress_length
+#   examples: |
+#     - mini
+#     - above the knee
+#     - knee length
+#     - midi
+#     - maxi
+#     - floor
+  
+- intent: pattern
+  examples: |
+    - animal print
+    - batik
+    - floral
+    - plaid
+    - polka
+    - dot
+  
+    
+
+
+  

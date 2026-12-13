@@ -1,0 +1,5 @@
+# The bot uses Rasa 2.x formats (version "2.0" training data, "unfeaturized" slot type).
+# Rasa 2.8 supports Python 3.6 to 3.8. Tested with Python 3.8 and Rasa 2.8.34 in Dec 2026.
+rasa==2.8.*
+# Newer websockets releases break the Sanic version Rasa 2.8 installs.
+websockets>=10,<11

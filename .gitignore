@@ -1,0 +1,27 @@
+# Secrets
+credentials.yml
+.env
+
+# Trained models and Rasa runtime files
+models/*
+!models/.gitkeep
+.rasa/
+rasa.db
+*.db
+events.db*
+results/
+story_graph.dot
+graph.html
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

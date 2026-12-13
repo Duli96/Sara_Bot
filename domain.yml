@@ -1,0 +1,291 @@
+version: "2.0"
+
+actions:
+- action_find_cloth
+
+entities:
+- pattern
+   
+
+intents:
+  - greet
+  - goodbye
+  - affirm
+  - deny
+  - mood_great
+  - mood_unhappy
+  - bot_challenge
+  - welcome_message
+  - need_help
+  - not_needed_help
+  - satisfied
+  - not_satisfied
+  - colors
+  - pattern
+  - female_dress
+  - female_cloth
+  - sleeves_length_dress
+  - sleeves_type_dress
+  - collar_type_dress
+  - color_dress
+  - pattern_dress
+  - female_blouse
+  - collar_type_blouse
+  - color_blouse
+
+    
+  # - female_cloth
+  # - male_cloth
+  # - sleeves_length
+  # - dress_length
+  # - pattern
+
+
+responses:
+  utter_greet:
+  - text: "👋 Hello, I`m Sara.\n
+           \t Your sales assistant.\n 
+            \t Do you need any help?"
+    
+            
+           
+  utter_question_about_showed_items:
+  - text: "Did you find your desired cloth from our fitting room? 😃"
+  
+  utter_question_about_looking_for_female:
+  - text: "Don`t worry 🙂 \n
+           I can help you.\n
+           What kind of item you are looking for? 👗👚"
+    buttons:
+        - title: "Dress"
+          payload: "/female_dress"
+        - title: "Blouse"
+          payload: "/collar_type_blouse"
+        - title: "Shirt"
+          payload: "/female_cloth"
+        - title: "T-Shirt"
+          payload: "/female_cloth"
+        - title: "Coat"
+          payload: "/female_cloth"
+        - title: "Skirt"
+          payload: "/female_cloth"
+        - title: "Pant"
+          payload: "/female_cloth"
+    button_type: reply
+        # - title: "Jean"
+        #   payload: "/not_satisfied"
+        # - title: "Short"
+        #   payload: "/not_satisfied"
+
+##TODO
+  utter_question_about_looking_for_male:
+  - text: "Then, what kind of item you are looking for?🙄"
+          
+  utter_preffered_trouser_type:
+  - text: "What is the preferred trouser type?"
+    buttons:
+        - title: "Straight"
+          payload: "/female_cloth"
+        - title: "Skinny"
+          payload: "/female_cloth"
+        - title: "Boot Cut"
+          payload: "/female_cloth"
+        - title: "Wide Leg"
+          payload: "/female_cloth"
+        - title: "Sailor Pants"
+          payload: "/female_cloth"
+        - title: "Hot Pants"
+          payload: "/female_cloth"
+    button_type: reply
+
+  utter_sleeve_length:
+  - text: "Can you tell me the sleeves length?"
+    buttons:
+        - title: "Sleeveless(tank)"
+          payload: "/female_cloth"
+        - title: "Short Sleeve(halfway between shoulder & elbow)"
+          payload: "/sleeves_length_dress"
+        - title: "Medium Sleeve(appx to the elbow)"
+          payload: "/female_cloth"
+    button_type: reply
+
+  utter_sleeve_type:
+  - text: "What kind of sleeve?"
+    buttons:
+        - title: "Sleeveless"
+          payload: "/female_cloth"
+        - title: "Short"
+          payload: "/sleeves_type_dress"
+        - title: "Puffed"
+          payload: "/female_cloth"
+        - title: "Puffed"
+          payload: "/female_cloth"
+    button_type: reply
+
+  utter_collar_type:
+  - text: "Can you tell me the collar type?"
+    buttons:
+        - title: "With Collars"
+          payload: "/female_cloth"
+        - title: "Collar Less"
+          payload: "/collar_type_dress"
+    button_type: reply
+
+  utter_fabric_type:
+  - text: "What is your preferred fabric type?"
+    buttons:
+        - title: "Chiffon"
+          payload: "/female_cloth"
+        - title: "Crochet"
+          payload: "/female_cloth"
+        - title: "Flannel"
+          payload: "/female_cloth"
+        - title: "Fleece"
+          payload: "/female_cloth"
+        - title: "Jersey"
+          payload: "/female_cloth"
+    button_type: reply
+
+  utter_dress_length:
+  - text: "What is your preferred dress length?"
+    buttons:
+        - title: "Mini"
+          payload: "/female_cloth"
+        - title: "Above the knee"
+          payload: "/female_cloth"
+        - title: "Knee length"
+          payload: "/female_cloth"
+        - title: "Midi"
+          payload: "/female_cloth"
+    button_type: reply
+
+  utter_desired_color:
+  - text: "Can you plz mention the desired color?"
+    
+
+  utter_prefered_pattern:
+  - text: "What kind of pattern do you prefer?"
+    buttons:
+        - title: "Animal print"
+          payload: "/female_cloth"
+        - title: "Batik"
+          payload: "/female_cloth"
+        - title: "Floral"
+          payload: "/female_cloth"
+        - title: "Polka"
+          payload: "/pattern_dress"
+    button_type: reply
+
+  utter_check_these_dress1:
+  - text: "Okay cool 😎\n
+           Check these out 👀"
+    image: "https://ibb.co/KD60PNd"
+
+  utter_check_these_dress2:
+  - text: "Do you want to see more? 😉"
+    buttons:
+        - title: "Yes 🙂"
+          payload: "/affirm"
+        - title: "No 🙁"
+          payload: "/affirm"
+    button_type: reply
+
+  utter_check_these_dress3:
+  - text: "What about this? 👀 \n
+           Do you like it?"
+    image: "https://ibb.co/CQfJcbL"
+    buttons:
+        - title: "Yes 🙂"
+          payload: "/affirm"
+        - title: "No 🙁"
+          payload: "/affirm"
+    button_type: reply
+
+  utter_check_these_dress11:
+  - text: "Okay cool 😎\n
+           Check these out 👀"
+    image: "https://ibb.co/PQkDWNk"
+
+  utter_check_these_dress22:
+  - text: "Do you want to see more? 😉"
+    buttons:
+        - title: "Yes 🙂"
+          payload: "/affirm"
+        - title: "No 🙁"
+          payload: "/affirm"
+    button_type: reply
+
+  utter_check_these_dress33:
+  - text: "What about this? 👀 \n
+           Do you like it?"
+    image: "https://i.ibb.co/dmtTXF1/2320-1.jpg"
+    buttons:
+        - title: "Yes 🙂"
+          payload: "/affirm"
+        - title: "No 🙁"
+          payload: "/affirm"
+    button_type: reply
+
+  utter_going_to_suggest:
+  - text: "Okay, select your desired item from the fitting room and I`ll find a best matching lower or upper cloth item which make a suit of clothes"
+    
+
+  utter_prefered_item_upper:
+  - text: "What is your preferred item?"
+    buttons:
+        - title: "Skirt"
+          payload: "/female_cloth"
+        - title: "Trouser"
+          payload: "/female_cloth"
+    button_type: reply
+
+  utter_did_that_help:
+  - text: "Was my selections helpful? 🙄"
+    buttons:
+        - title: "Yes, great! 👍"
+          payload: "/affirm"
+        - title: "No, not much 👎"
+          payload: "/affirm"
+    button_type: reply
+  utter_happy:
+  - text: "Whats your problem"
+
+  utter_thanks:
+  - text: "Great! 👍\n
+           Thanks for shopping with us 🙏\n
+           Have a nice day ⛅"
+
+  utter_another_chance:
+  - text: "Then give me another chance"
+  - text: "Can u plz check these out"
+    image: "https://i.imgur.com/nGF1K8f.jpg"
+
+  utter_goodbye:
+  - text: "Bye"
+
+  utter_iamabot:
+  - text: "I am a bot, powered by Rasa."
+
+  utter_greeting:
+  - text: "Hello, I`m Sara."
+
+  utter_welcome:
+  - text: Hi there! What can I help you with today?
+
+  utter_exactly_looking_for_female:
+  - text: "Then, Can u tell me exactly what are u looking for?"
+    buttons:
+        - title: "Suggestion for a suit"
+          payload: "/female_cloth"
+        - title: "Recommendation from previous customers"
+          payload: "/female_cloth"
+    button_type: reply
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
+
+slots:
+  pattern:
+    type: unfeaturized
+

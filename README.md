@@ -1,0 +1,59 @@
+# Sara: a RASA sales-assistant chatbot for a virtual dressing room
+
+> **Originally built in 2021 as part of my final-year project; uploaded from archive.**
+> The code is shown as it was in July 2021, with only secrets removed. It has not been modernised.
+
+Sara is a conversational sales assistant for an online clothing store. A shopper who could not find what they wanted in the virtual fitting room chats with Sara, who asks about the item type, sleeve length, sleeve type, collar and colour, then shows matching garments as images and checks whether the suggestions helped.
+
+## My role
+
+This chatbot was one component of a final-year group project, **"Virtual Dressing Room"**, at the Sri Lanka Institute of Information Technology (SLIIT), published at IEEE ICAC 2021:
+[doi.org/10.1109/ICAC54203.2021.9671198](https://doi.org/10.1109/ICAC54203.2021.9671198).
+
+What I did:
+- Designed the conversation flow for guided product search (greeting, need for help, item type, sleeve, collar, colour, results, feedback).
+- Wrote the NLU training data (23 intents) and the domain, with button-based quick replies and image responses.
+- Wrote stories and rules for the two main paths (dress and blouse) plus greeting, goodbye and bot-challenge handling.
+- Started a custom action (`action_find_cloth`) for entity-based pattern lookup.
+- Deployed the bot to Telegram through a webhook (via ngrok) for the demo.
+
+## Stack
+
+- [Rasa Open Source 2.x](https://rasa.com/docs/rasa/2.x/) (NLU + dialogue management, default DIET / TED pipeline)
+- Rasa SDK custom action server (Python)
+- Telegram channel connector
+
+## Project layout
+
+```
+actions/actions.py        custom action (action_find_cloth)
+data/nlu.yml              intents and training examples
+data/stories.yml          multi-turn conversation paths (dress, blouse)
+data/rules.yml            fixed rules (goodbye, bot challenge, welcome)
+domain.yml                intents, entities, slots, responses, buttons, images
+config.yml                NLU pipeline and policies (Rasa defaults)
+endpoints.yml             action server endpoint
+credentials.example.yml   template for channel credentials
+```
+
+## How to run
+
+Use Python 3.8 or earlier (Rasa 2.8 does not support newer versions).
+
+```bash
+python -m venv venv
+source venv/bin/activate          # Windows: venv\Scripts\activate
+pip install -r requirements.txt
+
+rasa train                         # trains a model into models/
+rasa run actions                   # terminal 1: custom action server on :5055
+rasa shell                         # terminal 2: chat in the terminal
+```
+
+Try: `hi` → `I need help` → `no` → pick **Dress** → follow the buttons → `blue`.
+
+### Telegram (optional)
+
+1. Create a bot with [@BotFather](https://t.me/BotFather) and copy its token.
+2. `cp credentials.example.yml credentials.yml` and fill in the token, bot username and a public HTTPS URL (for example from ngrok).
+3. `rasa run --credentials credentials.yml`

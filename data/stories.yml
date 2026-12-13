@@ -1,0 +1,113 @@
+version: "2.0"
+
+stories:
+
+#- story: happy path
+  #steps:
+ #- intent: greet
+ # - action: utter_greet
+ # - intent: need_help
+ # - action: utter_happy
+
+# - story: sad path 2
+#   steps:
+#   - intent: greet
+#   - action: utter_greet
+#   - intent: mood_unhappy
+#   - action: utter_check_these
+#   - action: utter_did_that_help
+#   - intent: deny
+#   - action: utter_goodbye
+
+# - story: finding another item(upper)
+#   steps:
+#   - intent: greet
+#   - action: utter_greet
+#   - intent: need_help
+#   - action: utter_question_about_showed_items
+#   - intent: not_satisfied
+#   - action: utter_question_about_looking_for_female
+#   - intent: female_cloth
+#   # - action: utter_sleeve_length
+#   # - intent: female_cloth
+#   # - action: utter_sleeve_type
+#   # - intent: female_cloth
+#   # - action: utter_collar_type
+#   # - intent: female_cloth
+#   # - action: utter_fabric_type
+#   # - intent: female_cloth
+#   # - action: utter_desired_color
+#   # - intent: colors
+#   - action: utter_prefered_pattern
+#   - intent: pattern
+#   - action: utter_check_these_dress1
+#   - intent: affirm
+#   - action: utter_did_that_help
+#   - intent: affirm
+#   - action: utter_thanks
+  
+
+# - story: another help
+#   steps:
+#   - intent: greet
+#   - action: utter_greet
+#   - intent: need_help
+#   - action: utter_question_about_showed_items
+#   - intent: satisfied
+#   - action: utter_exactly_looking_for_female
+
+- story: finding another item(blue dress)
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: need_help
+  - action: utter_question_about_showed_items
+  - intent: not_satisfied
+  - action: utter_question_about_looking_for_female
+  - intent: female_dress
+  - action: utter_sleeve_length
+  - intent: sleeves_length_dress
+  - action: utter_sleeve_type
+  - intent: sleeves_type_dress
+  - action: utter_collar_type
+  - intent: collar_type_dress
+  - action: utter_desired_color
+  - intent: color_dress
+  # - action: utter_prefered_pattern
+  # - intent: pattern_dress
+  - action: utter_check_these_dress1
+  - action: utter_check_these_dress2
+  - intent: affirm
+  - action: utter_check_these_dress3
+  - intent: affirm
+  - action: utter_did_that_help
+  - intent: affirm
+  - action: utter_thanks
+
+- story: finding blouse
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: need_help
+  - action: utter_question_about_showed_items
+  - intent: not_satisfied
+  - action: utter_question_about_looking_for_female
+  - intent: female_blouse
+  - action: utter_sleeve_length
+  - intent: sleeves_length_dress
+  - action: utter_sleeve_type
+  - intent: sleeves_type_dress
+  - action: utter_collar_type
+  - intent: collar_type_blouse
+  - action: utter_desired_color
+  - intent: color_blouse
+  # - action: utter_prefered_pattern
+  # - intent: pattern_dress
+  - action: utter_check_these_dress11
+  - action: utter_check_these_dress22
+  - intent: affirm
+  - action: utter_check_these_dress33
+  - intent: affirm
+  - action: utter_did_that_help
+  - intent: affirm
+  - action: utter_thanks
